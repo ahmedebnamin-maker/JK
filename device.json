@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T21:18:37Z",
+  "device": {
+    "cpuName": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "logicalProcessors": 12,
+    "isLaptop": false,
+    "ram": {
+      "totalGB": 11.7,
+      "nominalGB": 12,
+      "modules": 2,
+      "slots": 2,
+      "speedMHz": 2667,
+      "type": "DDR4",
+      "soldered": false
+    },
+    "storage": {
+      "drive": "C:",
+      "totalGB": 402.4,
+      "freeGB": 60.5,
+      "type": "SSD"
+    },
+    "screen": {
+      "width": 1920,
+      "height": 1080,
+      "refreshHz": 60
+    },
+    "gpus": [
+      {
+        "name": "Intel(R) UHD Graphics 630",
+        "vramGB": 0.12
+      }
+    ]
+  }
+}

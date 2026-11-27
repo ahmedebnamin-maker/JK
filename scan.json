@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T21:18:37Z",
+  "scan": {
+    "error": "",
+    "truncated": false,
+    "seconds": 0.4,
+    "totalBytes": 93845035068,
+    "folders": [
+      {
+        "path": "/home\\AppData",
+        "bytes": 41016937524,
+        "files": 118420
+      },
+      {
+        "path": "/home\\Downloads",
+        "bytes": 22978074948,
+        "files": 1893
+      },
+      {
+        "path": "/home\\Videos",
+        "bytes": 17179869120,
+        "files": 214
+      },
+      {
+        "path": "/home\\Documents",
+        "bytes": 9341553834,
+        "files": 5360
+      },
+      {
+        "path": "/home\\Desktop",
+        "bytes": 3328599642,
+        "files": 402
+      }
+    ]
+  }
+}

@@ -1,0 +1,1106 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T21:18:37Z",
+  "live": {
+    "available": true,
+    "latest": {
+      "cpuPercent": 7.0,
+      "ramPercent": 93.1,
+      "ramUsedGB": 10.9,
+      "diskUsedPercent": 85.0,
+      "downKBps": 8.2,
+      "upKBps": 1.9
+    },
+    "average": {
+      "cpuPercent": 7.9,
+      "ramPercent": 92.5,
+      "ramUsedGB": 10.82,
+      "diskUsedPercent": 85.0,
+      "downKBps": 35.7,
+      "upKBps": 6.9
+    },
+    "averagedSamples": 30,
+    "history": [
+      {
+        "t": 1795554998,
+        "cpuPercent": 12.0,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.0,
+        "upKBps": 1.3
+      },
+      {
+        "t": 1795554999,
+        "cpuPercent": 11.0,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 901.5,
+        "upKBps": 123.4
+      },
+      {
+        "t": 1795555000,
+        "cpuPercent": 8.1,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.92,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555001,
+        "cpuPercent": 4.7,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.92,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.8,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555002,
+        "cpuPercent": 2.4,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.6,
+        "upKBps": 3.7
+      },
+      {
+        "t": 1795555003,
+        "cpuPercent": 2.2,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.0,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555004,
+        "cpuPercent": 4.3,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.89,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.4,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555005,
+        "cpuPercent": 7.7,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.2,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555006,
+        "cpuPercent": 10.7,
+        "ramPercent": 92.8,
+        "ramUsedGB": 10.86,
+        "diskUsedPercent": 85.0,
+        "downKBps": 11.0,
+        "upKBps": 3.5
+      },
+      {
+        "t": 1795555007,
+        "cpuPercent": 30.0,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.84,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.6,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555008,
+        "cpuPercent": 10.9,
+        "ramPercent": 92.5,
+        "ramUsedGB": 10.82,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.0,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555009,
+        "cpuPercent": 8.0,
+        "ramPercent": 92.3,
+        "ramUsedGB": 10.8,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.7,
+        "upKBps": 3.6
+      },
+      {
+        "t": 1795555010,
+        "cpuPercent": 4.6,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.78,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.3,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555011,
+        "cpuPercent": 2.3,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.2,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555012,
+        "cpuPercent": 2.3,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.1,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555013,
+        "cpuPercent": 4.4,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.2,
+        "upKBps": 3.5
+      },
+      {
+        "t": 1795555014,
+        "cpuPercent": 7.8,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.5,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555015,
+        "cpuPercent": 10.8,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.6,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555016,
+        "cpuPercent": 12.0,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.1,
+        "upKBps": 3.6
+      },
+      {
+        "t": 1795555017,
+        "cpuPercent": 10.9,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.3,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555018,
+        "cpuPercent": 7.9,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.7,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555019,
+        "cpuPercent": 4.5,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.9,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555020,
+        "cpuPercent": 2.3,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.77,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.0,
+        "upKBps": 3.5
+      },
+      {
+        "t": 1795555021,
+        "cpuPercent": 2.3,
+        "ramPercent": 92.2,
+        "ramUsedGB": 10.79,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.1,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555022,
+        "cpuPercent": 4.5,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.81,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.6,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555023,
+        "cpuPercent": 7.9,
+        "ramPercent": 92.5,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.3,
+        "upKBps": 3.6
+      },
+      {
+        "t": 1795555024,
+        "cpuPercent": 10.8,
+        "ramPercent": 92.7,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.6,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555025,
+        "cpuPercent": 12.0,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555026,
+        "cpuPercent": 10.8,
+        "ramPercent": 93.0,
+        "ramUsedGB": 10.88,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.6,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555027,
+        "cpuPercent": 7.8,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.3,
+        "upKBps": 3.6
+      },
+      {
+        "t": 1795555028,
+        "cpuPercent": 4.5,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.7,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555029,
+        "cpuPercent": 2.3,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.1,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555030,
+        "cpuPercent": 20.3,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.92,
+        "diskUsedPercent": 85.0,
+        "downKBps": 910.0,
+        "upKBps": 123.5
+      },
+      {
+        "t": 1795555031,
+        "cpuPercent": 4.6,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 11.0,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555032,
+        "cpuPercent": 7.9,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.7,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555033,
+        "cpuPercent": 10.9,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.3,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555034,
+        "cpuPercent": 12.0,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.89,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.0,
+        "upKBps": 3.6
+      },
+      {
+        "t": 1795555035,
+        "cpuPercent": 10.8,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.6,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555036,
+        "cpuPercent": 7.8,
+        "ramPercent": 92.8,
+        "ramUsedGB": 10.86,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.4,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555037,
+        "cpuPercent": 4.4,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.84,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.2,
+        "upKBps": 3.5
+      },
+      {
+        "t": 1795555038,
+        "cpuPercent": 2.3,
+        "ramPercent": 92.5,
+        "ramUsedGB": 10.82,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.1,
+        "upKBps": 1.4
+      },
+      {
+        "t": 1795555039,
+        "cpuPercent": 2.4,
+        "ramPercent": 92.3,
+        "ramUsedGB": 10.8,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.2,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555040,
+        "cpuPercent": 4.6,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.78,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.3,
+        "upKBps": 1.5
+      },
+      {
+        "t": 1795555041,
+        "cpuPercent": 8.0,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.7,
+        "upKBps": 3.7
+      },
+      {
+        "t": 1795555042,
+        "cpuPercent": 10.9,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.0,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555043,
+        "cpuPercent": 12.0,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.6,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555044,
+        "cpuPercent": 10.7,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 11.0,
+        "upKBps": 3.4
+      },
+      {
+        "t": 1795555045,
+        "cpuPercent": 7.7,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.2,
+        "upKBps": 1.3
+      },
+      {
+        "t": 1795555046,
+        "cpuPercent": 4.3,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.4,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555047,
+        "cpuPercent": 2.2,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.0,
+        "upKBps": 1.6
+      },
+      {
+        "t": 1795555048,
+        "cpuPercent": 2.4,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.6,
+        "upKBps": 3.7
+      },
+      {
+        "t": 1795555049,
+        "cpuPercent": 4.7,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.8,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555050,
+        "cpuPercent": 8.1,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.77,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555051,
+        "cpuPercent": 11.0,
+        "ramPercent": 92.2,
+        "ramUsedGB": 10.79,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.5,
+        "upKBps": 3.4
+      },
+      {
+        "t": 1795555052,
+        "cpuPercent": 12.0,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.81,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.0,
+        "upKBps": 1.3
+      },
+      {
+        "t": 1795555053,
+        "cpuPercent": 28.6,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.3,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555054,
+        "cpuPercent": 7.6,
+        "ramPercent": 92.7,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.8,
+        "upKBps": 1.6
+      },
+      {
+        "t": 1795555055,
+        "cpuPercent": 4.2,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.8,
+        "upKBps": 3.7
+      },
+      {
+        "t": 1795555056,
+        "cpuPercent": 2.2,
+        "ramPercent": 93.0,
+        "ramUsedGB": 10.88,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.9,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555057,
+        "cpuPercent": 2.4,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.8,
+        "upKBps": 5.2
+      },
+      {
+        "t": 1795555058,
+        "cpuPercent": 4.8,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.5,
+        "upKBps": 3.4
+      },
+      {
+        "t": 1795555059,
+        "cpuPercent": 8.2,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.4,
+        "upKBps": 1.3
+      },
+      {
+        "t": 1795555060,
+        "cpuPercent": 11.0,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.92,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.9,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555061,
+        "cpuPercent": 12.0,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 902.7,
+        "upKBps": 121.6
+      },
+      {
+        "t": 1795555062,
+        "cpuPercent": 10.6,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.3,
+        "upKBps": 3.8
+      },
+      {
+        "t": 1795555063,
+        "cpuPercent": 7.5,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.1,
+        "upKBps": 5.3
+      },
+      {
+        "t": 1795555064,
+        "cpuPercent": 4.2,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.89,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.0,
+        "upKBps": 5.1
+      },
+      {
+        "t": 1795555065,
+        "cpuPercent": 2.2,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.0,
+        "upKBps": 3.3
+      },
+      {
+        "t": 1795555066,
+        "cpuPercent": 2.5,
+        "ramPercent": 92.8,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.4,
+        "upKBps": 1.2
+      },
+      {
+        "t": 1795555067,
+        "cpuPercent": 4.9,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.7,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555068,
+        "cpuPercent": 8.3,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.82,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.4,
+        "upKBps": 1.7
+      },
+      {
+        "t": 1795555069,
+        "cpuPercent": 11.1,
+        "ramPercent": 92.3,
+        "ramUsedGB": 10.8,
+        "diskUsedPercent": 85.0,
+        "downKBps": 11.0,
+        "upKBps": 3.8
+      },
+      {
+        "t": 1795555070,
+        "cpuPercent": 12.0,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.78,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.4,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555071,
+        "cpuPercent": 10.5,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.7,
+        "upKBps": 5.1
+      },
+      {
+        "t": 1795555072,
+        "cpuPercent": 7.4,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.3,
+        "upKBps": 3.3
+      },
+      {
+        "t": 1795555073,
+        "cpuPercent": 4.1,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.9,
+        "upKBps": 1.2
+      },
+      {
+        "t": 1795555074,
+        "cpuPercent": 2.2,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.0,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555075,
+        "cpuPercent": 2.5,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 1.7
+      },
+      {
+        "t": 1795555076,
+        "cpuPercent": 22.9,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.3,
+        "upKBps": 3.9
+      },
+      {
+        "t": 1795555077,
+        "cpuPercent": 8.4,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.8,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555078,
+        "cpuPercent": 11.1,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.0,
+        "upKBps": 5.1
+      },
+      {
+        "t": 1795555079,
+        "cpuPercent": 12.0,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.5,
+        "upKBps": 3.2
+      },
+      {
+        "t": 1795555080,
+        "cpuPercent": 10.5,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.77,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.6,
+        "upKBps": 1.2
+      },
+      {
+        "t": 1795555081,
+        "cpuPercent": 7.3,
+        "ramPercent": 92.2,
+        "ramUsedGB": 10.79,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.8,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555082,
+        "cpuPercent": 4.0,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.81,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.9,
+        "upKBps": 1.7
+      },
+      {
+        "t": 1795555083,
+        "cpuPercent": 2.1,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.7,
+        "upKBps": 3.9
+      },
+      {
+        "t": 1795555084,
+        "cpuPercent": 2.5,
+        "ramPercent": 92.7,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.7,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555085,
+        "cpuPercent": 5.0,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.2,
+        "upKBps": 5.1
+      },
+      {
+        "t": 1795555086,
+        "cpuPercent": 8.4,
+        "ramPercent": 93.0,
+        "ramUsedGB": 10.88,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.9,
+        "upKBps": 3.2
+      },
+      {
+        "t": 1795555087,
+        "cpuPercent": 11.2,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.4,
+        "upKBps": 1.2
+      },
+      {
+        "t": 1795555088,
+        "cpuPercent": 12.0,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555089,
+        "cpuPercent": 10.4,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.8,
+        "upKBps": 1.8
+      },
+      {
+        "t": 1795555090,
+        "cpuPercent": 7.2,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.92,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.7,
+        "upKBps": 3.9
+      },
+      {
+        "t": 1795555091,
+        "cpuPercent": 4.0,
+        "ramPercent": 93.3,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.1,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555092,
+        "cpuPercent": 2.1,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.91,
+        "diskUsedPercent": 85.0,
+        "downKBps": 908.5,
+        "upKBps": 125.0
+      },
+      {
+        "t": 1795555093,
+        "cpuPercent": 2.6,
+        "ramPercent": 93.2,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.2,
+        "upKBps": 3.1
+      },
+      {
+        "t": 1795555094,
+        "cpuPercent": 5.1,
+        "ramPercent": 93.0,
+        "ramUsedGB": 10.89,
+        "diskUsedPercent": 85.0,
+        "downKBps": 11.0,
+        "upKBps": 1.1
+      },
+      {
+        "t": 1795555095,
+        "cpuPercent": 8.5,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.5,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555096,
+        "cpuPercent": 11.2,
+        "ramPercent": 92.8,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.9,
+        "upKBps": 1.8
+      },
+      {
+        "t": 1795555097,
+        "cpuPercent": 12.0,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 6.6,
+        "upKBps": 4.0
+      },
+      {
+        "t": 1795555098,
+        "cpuPercent": 10.3,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.81,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.2,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555099,
+        "cpuPercent": 25.2,
+        "ramPercent": 92.3,
+        "ramUsedGB": 10.79,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.2,
+        "upKBps": 5.0
+      },
+      {
+        "t": 1795555100,
+        "cpuPercent": 3.9,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.78,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.1,
+        "upKBps": 3.1
+      },
+      {
+        "t": 1795555101,
+        "cpuPercent": 2.1,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.2,
+        "upKBps": 1.1
+      },
+      {
+        "t": 1795555102,
+        "cpuPercent": 2.6,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 2.5,
+        "upKBps": 0.5
+      },
+      {
+        "t": 1795555103,
+        "cpuPercent": 5.2,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 4.7,
+        "upKBps": 1.8
+      },
+      {
+        "t": 1795555104,
+        "cpuPercent": 8.6,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 7.2,
+        "upKBps": 4.0
+      },
+      {
+        "t": 1795555105,
+        "cpuPercent": 11.3,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.3,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555106,
+        "cpuPercent": 11.9,
+        "ramPercent": 91.7,
+        "ramUsedGB": 10.73,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.7,
+        "upKBps": 5.0
+      },
+      {
+        "t": 1795555107,
+        "cpuPercent": 10.3,
+        "ramPercent": 91.8,
+        "ramUsedGB": 10.74,
+        "diskUsedPercent": 85.0,
+        "downKBps": 10.9,
+        "upKBps": 3.1
+      },
+      {
+        "t": 1795555108,
+        "cpuPercent": 7.1,
+        "ramPercent": 91.9,
+        "ramUsedGB": 10.75,
+        "diskUsedPercent": 85.0,
+        "downKBps": 9.9,
+        "upKBps": 1.1
+      },
+      {
+        "t": 1795555109,
+        "cpuPercent": 3.8,
+        "ramPercent": 92.0,
+        "ramUsedGB": 10.76,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.0,
+        "upKBps": 0.6
+      },
+      {
+        "t": 1795555110,
+        "cpuPercent": 2.1,
+        "ramPercent": 92.1,
+        "ramUsedGB": 10.78,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.5,
+        "upKBps": 1.9
+      },
+      {
+        "t": 1795555111,
+        "cpuPercent": 2.6,
+        "ramPercent": 92.3,
+        "ramUsedGB": 10.79,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.2,
+        "upKBps": 4.1
+      },
+      {
+        "t": 1795555112,
+        "cpuPercent": 5.2,
+        "ramPercent": 92.4,
+        "ramUsedGB": 10.81,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.6,
+        "upKBps": 5.4
+      },
+      {
+        "t": 1795555113,
+        "cpuPercent": 8.7,
+        "ramPercent": 92.6,
+        "ramUsedGB": 10.83,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.0,
+        "upKBps": 5.0
+      },
+      {
+        "t": 1795555114,
+        "cpuPercent": 11.3,
+        "ramPercent": 92.7,
+        "ramUsedGB": 10.85,
+        "diskUsedPercent": 85.0,
+        "downKBps": 1.7,
+        "upKBps": 3.0
+      },
+      {
+        "t": 1795555115,
+        "cpuPercent": 11.9,
+        "ramPercent": 92.9,
+        "ramUsedGB": 10.87,
+        "diskUsedPercent": 85.0,
+        "downKBps": 3.4,
+        "upKBps": 1.1
+      },
+      {
+        "t": 1795555116,
+        "cpuPercent": 10.2,
+        "ramPercent": 93.0,
+        "ramUsedGB": 10.89,
+        "diskUsedPercent": 85.0,
+        "downKBps": 5.7,
+        "upKBps": 0.6
+      },
+      {
+        "t": 1795555117,
+        "cpuPercent": 7.0,
+        "ramPercent": 93.1,
+        "ramUsedGB": 10.9,
+        "diskUsedPercent": 85.0,
+        "downKBps": 8.2,
+        "upKBps": 1.9
+      }
+    ]
+  }
+}

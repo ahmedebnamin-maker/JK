@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "error": {
+    "code": "unauthorized",
+    "message": "A valid token is required."
+  }
+}

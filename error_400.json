@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "error": {
+    "code": "bad_path",
+    "message": "Network and device paths are not allowed."
+  }
+}

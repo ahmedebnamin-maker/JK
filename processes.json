@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T21:18:37Z",
+  "processes": {
+    "available": true,
+    "topByRam": [
+      {
+        "name": "chrome.exe",
+        "count": 24,
+        "ramMB": 3120.4,
+        "cpuPercent": 3.1,
+        "restricted": false
+      },
+      {
+        "name": "Code.exe",
+        "count": 9,
+        "ramMB": 1180.7,
+        "cpuPercent": 1.2,
+        "restricted": false
+      },
+      {
+        "name": "svchost.exe",
+        "count": 68,
+        "ramMB": 980.5,
+        "cpuPercent": 0.9,
+        "restricted": true
+      },
+      {
+        "name": "ms-teams.exe",
+        "count": 6,
+        "ramMB": 620.0,
+        "cpuPercent": 0.7,
+        "restricted": false
+      },
+      {
+        "name": "WhatsApp.exe",
+        "count": 5,
+        "ramMB": 540.0,
+        "cpuPercent": 0.3,
+        "restricted": false
+      }
+    ],
+    "topByCpu": [
+      {
+        "name": "chrome.exe",
+        "count": 24,
+        "ramMB": 3120.4,
+        "cpuPercent": 3.1,
+        "restricted": false
+      },
+      {
+        "name": "MsMpEng.exe",
+        "count": 1,
+        "ramMB": 410.2,
+        "cpuPercent": 1.8,
+        "restricted": true
+      },
+      {
+        "name": "Code.exe",
+        "count": 9,
+        "ramMB": 1180.7,
+        "cpuPercent": 1.2,
+        "restricted": false
+      },
+      {
+        "name": "svchost.exe",
+        "count": 68,
+        "ramMB": 980.5,
+        "cpuPercent": 0.9,
+        "restricted": true
+      },
+      {
+        "name": "ms-teams.exe",
+        "count": 6,
+        "ramMB": 620.0,
+        "cpuPercent": 0.7,
+        "restricted": false
+      }
+    ],
+    "averagedSamples": 10,
+    "elevated": false,
+    "restrictedProcesses": 14
+  }
+}

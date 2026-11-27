@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-24T21:18:37Z",
+  "assessment": {
+    "useCase": "Office",
+    "overallScore": 90,
+    "verdict": "For office and daily use: comfortably meets the needs.",
+    "performanceIndex": 37,
+    "category": "Strong office / light gaming",
+    "cpu": {
+      "recognized": true,
+      "vendor": "Intel",
+      "family": "Core i5",
+      "generation": "10th Gen",
+      "releaseYear": 2020,
+      "mobile": false,
+      "socket": "LGA1200"
+    },
+    "scores": {
+      "cpu": 47,
+      "gpu": 10,
+      "ram": 55,
+      "storage": 75,
+      "screen": 55
+    },
+    "fit": {
+      "cpu": 100,
+      "gpu": 85,
+      "ram": 85,
+      "storage": 85,
+      "screen": 85
+    },
+    "fitByUseCase": {
+      "office": 90,
+      "gaming": 51,
+      "creator": 55,
+      "developer": 75
+    },
+    "liveUsed": true,
+    "liveRamPercent": 92.5,
+    "yearsLeft": 0,
+    "limitingComponent": "RAM",
+    "primaryGpu": "Intel(R) UHD Graphics 630",
+    "hasDiscreteGpu": false,
+    "screenLabel": "Full HD",
+    "priceNote": "Approximate US-dollar street prices (late 2026). RAM, SSD and graphics-card prices are volatile right now, and local prices (e.g. in Egypt) differ: use these as a budget guide only.",
+    "advice": [
+      {
+        "code": "cpu.age",
+        "component": "CPU",
+        "urgency": "ok",
+        "text": "10th Gen (~2020, about 6 years old). Rule of thumb: about 2 more comfortable years for office and daily use."
+      },
+      {
+        "code": "gpu.integrated",
+        "component": "GPU",
+        "urgency": "ok",
+        "text": "Integrated graphics are fine for office work, video and light games. Modern 3D games need a dedicated GPU (you can add a graphics card)."
+      },
+      {
+        "code": "ram.pressure",
+        "component": "RAM",
+        "urgency": "now",
+        "text": "Using 92.5% of the RAM right now (10.8 of 11.7 GB): the PC is short of memory, so Windows leans on the slow disk. Close the heaviest apps (see the list below) or add RAM."
+      },
+      {
+        "code": "storage.ssd",
+        "component": "Storage",
+        "urgency": "ok",
+        "text": "The system drive is an SSD (good)."
+      },
+      {
+        "code": "storage.free_space_low",
+        "component": "Storage",
+        "urgency": "soon",
+        "text": "Only 15.0% of drive C: is free. Try to keep at least 20% free."
+      }
+    ],
+    "recommendations": [
+      {
+        "code": "ram.close_apps",
+        "component": "RAM",
+        "priority": "now",
+        "title": "Close memory-heavy apps first (costs nothing)",
+        "detail": "Right now 92.5% of your RAM is in use (10.8 GB), so more memory would be felt immediately. Closing browser tabs and background apps helps at once. The apps using the most memory are listed under \"Top apps by RAM\".",
+        "examples": "",
+        "priceMinUSD": 0,
+        "priceMaxUSD": 0,
+        "extraYears": 0
+      },
+      {
+        "code": "ram.upgrade",
+        "component": "RAM",
+        "priority": "now",
+        "title": "Replace the sticks with a 16 GB kit",
+        "detail": "Right now 92.5% of your RAM is in use (10.8 GB), so more memory would be felt immediately. The slots look full (or the slot count is unknown): swap in a larger matching kit.",
+        "examples": "DDR4 DIMM, same speed as installed",
+        "priceMinUSD": 45,
+        "priceMaxUSD": 65,
+        "extraYears": 1
+      },
+      {
+        "code": "overall.lifespan",
+        "component": "Overall",
+        "priority": "now",
+        "title": "How long to keep this device",
+        "detail": "For Office use this device should stay comfortable for roughly 0 more year(s); the first part to run out is the RAM. The RAM/storage steps above cost about $165-$230 in total and are the cheapest way to extend its life.",
+        "examples": "",
+        "priceMinUSD": 165,
+        "priceMaxUSD": 230,
+        "extraYears": 0
+      },
+      {
+        "code": "storage.free_space",
+        "component": "Storage",
+        "priority": "soon",
+        "title": "Free up space (costs nothing), or move to a 1000 GB SSD",
+        "detail": "Start free: remove unused apps, empty Downloads, and run Disk Cleanup. If it fills up again, a larger SSD is the permanent fix.",
+        "examples": "Free cleanup first; then any NVMe/SATA SSD",
+        "priceMinUSD": 120,
+        "priceMaxUSD": 165,
+        "extraYears": 2
+      },
+      {
+        "code": "cpu.ok",
+        "component": "CPU",
+        "priority": "ok",
+        "title": "No CPU upgrade needed",
+        "detail": "The 10th Gen CPU (~6 years old) still meets your needs. Spend on RAM/SSD first if anything.",
+        "examples": "",
+        "priceMinUSD": 0,
+        "priceMaxUSD": 0,
+        "extraYears": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "disks": {
+    "available": true,
+    "items": [
+      {
+        "index": 0,
+        "model": "Demo NVMe SSD 512GB",
+        "bus": "NVMe",
+        "sizeGB": 476.9,
+        "smartAvailable": true,
+        "needsElevation": false,
+        "status": "good",
+        "temperatureC": 38,
+        "powerOnHours": 4210,
+        "percentUsed": 3,
+        "spareLeftPercent": 100,
+        "reallocatedSectors": null,
+        "pendingSectors": null,
+        "uncorrectableSectors": null,
+        "mediaErrors": 0,
+        "findings": [
+          {
+            "code": "disk.ok",
+            "urgency": "ok",
+            "text": "The drive reports no problems. This is not a guarantee: keep backups of important files."
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "model": "Demo HDD 1TB",
+        "bus": "SATA",
+        "sizeGB": 931.5,
+        "smartAvailable": true,
+        "needsElevation": false,
+        "status": "warning",
+        "temperatureC": 41,
+        "powerOnHours": 21870,
+        "percentUsed": null,
+        "spareLeftPercent": null,
+        "reallocatedSectors": 8,
+        "pendingSectors": 0,
+        "uncorrectableSectors": 0,
+        "mediaErrors": null,
+        "findings": [
+          {
+            "code": "disk.reallocated",
+            "urgency": "soon",
+            "text": "The drive has replaced damaged sectors. A few can be normal, but watch it and keep backups."
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "model": "Demo USB Drive",
+        "bus": "USB",
+        "sizeGB": 57.7,
+        "smartAvailable": false,
+        "needsElevation": false,
+        "status": "unknown",
+        "temperatureC": null,
+        "powerOnHours": null,
+        "percentUsed": null,
+        "spareLeftPercent": null,
+        "reallocatedSectors": null,
+        "pendingSectors": null,
+        "uncorrectableSectors": null,
+        "mediaErrors": null,
+        "findings": [
+          {
+            "code": "disk.smart_unavailable",
+            "urgency": "ok",
+            "text": "This drive does not report health data (common for USB enclosures and some RAID setups)."
+          }
+        ]
+      }
+    ]
+  }
+}
